@@ -1,4 +1,4 @@
-ational Railways UK: Q1 2024 Performance Analysis — README
+Rational Railways UK: Q1 2024 Performance Analysis — README
 Overview
 A 3-page Power BI dashboard analyzing Q1 2024 ticketing revenue and operational reliability for UK National Railways. Overall On-Time Rate: 86.82% | Total Revenue: 742K.
 
